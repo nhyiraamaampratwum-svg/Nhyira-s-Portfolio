@@ -269,7 +269,7 @@ form .btn {
     display: block;
   }
 
-  #nav-links {
+  #nav-links { 
     display: none;
     flex-direction: column;
     width: 100%;
