@@ -259,3 +259,40 @@ form .btn {
 #form-success {
   font-weight: bold;
 }
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  #menu-toggle {
+    display: block;
+  }
+
+  #nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services ul {
+    grid-template-columns: 1fr;
+  }
+
+  .tag {
+    font-size: 24px;
+  }
+}
