@@ -276,7 +276,7 @@ form .btn {
     margin-top: 15px;
   }
 
-  .nav-links.open {
+  #nav-links.open {
     display: flex;
   }
 
