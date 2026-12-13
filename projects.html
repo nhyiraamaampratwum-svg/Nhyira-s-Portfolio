@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Nhyira Wurba: a YouTube downloader in Python and a calculator.">
+  <title>Projects | Nhyira Wurba</title>
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">Nhyira Wurba</a>
+      <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="theme-toggle" aria-label="Toggle theme">🌓</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Projects</h1>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="python">Python</button>
+      <button class="filter-btn" data-filter="javascript">JavaScript</button>
+    </div>
+
+    <section class="grid">
+      <article class="card" data-category="python">
+        <img src="youtube-downloader.svg" alt="Icon of a play button with a download arrow" class="icon">
+        <p class="label">01 / Python</p>
+        <h2>YouTube Downloader</h2>
+        <p>Downloads a video when you give it a YouTube link.</p>
+      </article>
+
+      <article class="card" data-category="javascript">
+        <img src="calculator.svg" alt="Icon of a calculator" class="icon">
+        <p class="label">02 / JavaScript</p>
+        <h2>Calculator</h2>
+        <p>Adds, subtracts, multiplies and divides.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Maame Ama Wurba Nhyira Ampratwum. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
