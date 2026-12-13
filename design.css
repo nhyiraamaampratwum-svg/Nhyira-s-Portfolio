@@ -157,3 +157,65 @@ footer {
   padding: 20px;
   border-top: 2px solid var(--text);
 }
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.filter-btn {
+  padding: 6px 15px;
+  border: 2px solid var(--text);
+  background: none;
+  color: var(--text);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  border: 2px solid var(--text);
+  background: var(--box);
+  padding: 20px;
+}
+
+.card h2 {
+  border: none;
+  background: none;
+  padding: 0;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.card p {
+  margin-bottom: 15px;
+}
+
+.label {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+  padding: 8px;
+  margin-bottom: 15px;
+  background: #ecebe4;
+  border: 2px solid var(--text);
+}
+
+.card.hidden {
+  display: none;
+}
